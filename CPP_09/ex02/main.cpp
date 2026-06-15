@@ -4,7 +4,6 @@ void tester();
 
 void tester()
 {
-    
     std::cout <<BLUE<< "\n\t\tTester CPP 09: ex 2:\n"<< END << std::endl;
     std::cout << "this tester will create 10 random sequences and organize" << std::endl;
     std::cout << "it with the algorithm of ford jonson:\n" << std::endl;
